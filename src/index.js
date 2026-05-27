@@ -3,7 +3,6 @@ import ReactDOM from 'react-dom/client';
 import {BrowserRouter, Route, Routes} from "react-router-dom"
 import './index.css';
 import Home from './Components/Home';
-import ProtectedRoute from "./ProtectedRoute";
 const root = ReactDOM.createRoot(document.getElementById('root'));
 root.render(
   <React.StrictMode>
@@ -11,7 +10,7 @@ root.render(
       <Routes>
         <Route path="/*" 
         
-        element={<ProtectedRoute><Home /></ProtectedRoute>}
+        element={<Home />}
         />
       </Routes>
     </BrowserRouter>
