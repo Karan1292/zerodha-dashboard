@@ -1,5 +1,4 @@
 import React from "react";
-import { Navigate } from "react-router-dom";
 
 const ProtectedRoute = ({ children }) => {
 
@@ -7,12 +6,10 @@ const ProtectedRoute = ({ children }) => {
 
   if (!token) {
 
-    return (
-      <Navigate
-        to="https://zerodha-frontend-f9qb.onrender.com/login"
-      />
-    );
+    window.location.href =
+      "https://zerodha-frontend-f9qb.onrender.com/login";
 
+    return null;
   }
 
   return children;
